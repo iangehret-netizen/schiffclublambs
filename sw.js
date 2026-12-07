@@ -1,4 +1,4 @@
-const CACHE_NAME = "schiff-app-v5";
+const CACHE_NAME = "schiff-app-v6";
 const ASSETS_TO_CACHE = [
   "./",
   "./index.html",
